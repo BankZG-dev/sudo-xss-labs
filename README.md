@@ -30,4 +30,4 @@ All challenges were solved in a controlled lab environment, **not** on productio
 
 ---
 📌 Originally completed as part of **DES489: Ethical Hacking and Cybersecurity in Practice**  
-Sirindhorn International Institute of Technology, Thammasat University (2025)
+Sirindhorn International Institute of Technology, Thammasat University (2025).
